@@ -1,6 +1,6 @@
 # Mac Control Dashboard (MCD)
 
-MCD manages Mac agents, reviewed projects, tasks and shared handoffs. Mission Control is retired.
+MCD manages Mac agents, reviewed projects, tasks and shared handoffs.
 
 MIT licensed, personal/commercial use and independent forks welcome. No ongoing upstream development, support, security fixes or PR review is promised.
 
